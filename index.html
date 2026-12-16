@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deltagerinformation – Farvestudie 1, SDU</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--ink:#1d2228;--muted:#5b6470;--line:#e3e6ea;--bg:#fff;--soft:#f5f7f9;--accent:#0b5d7a;--accent-ink:#fff}
+  @media(prefers-color-scheme:dark){:root{--ink:#e8ebee;--muted:#a3acb7;--line:#2f353c;--bg:#14181c;--soft:#1d2329;--accent:#5bb5d5;--accent-ink:#0b1216}}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+  .bar{max-width:720px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .org{font-size:14px;color:var(--muted);line-height:1.3}
+  .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex-shrink:0}
+  .lang button{border:0;background:none;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
+  .lang button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+  main{max-width:720px;margin:0 auto;padding:28px 20px 60px}
+  h1{font-size:1.55rem;line-height:1.3;margin:0 0 8px}
+  h2{font-size:1.15rem;line-height:1.35;margin:34px 0 8px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px;padding-left:1.2em}
+  a{color:var(--accent)}
+  .sub{color:var(--muted)}
+  .small{font-size:14px;color:var(--muted)}
+  .jump{background:var(--soft);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 20px;font-size:16px}
+  .jump a{font-weight:600}
+  .contacts{display:grid;gap:12px;margin:12px 0 20px}
+  @media(min-width:560px){.contacts{grid-template-columns:1fr 1fr}}
+  .card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.5}
+  .card strong{display:block;font-size:16px}
+  .cta{margin:40px 0 0;padding:24px 20px;border-radius:14px;background:var(--soft)}
+  .cta fieldset{border:0;margin:0 0 12px;padding:0}
+  .cta legend{font-weight:600;margin-bottom:6px;padding:0}
+  .cta label{display:inline-flex;align-items:center;gap:8px;margin-right:24px;padding:6px 0;cursor:pointer}
+  .cta input{width:20px;height:20px;accent-color:var(--accent)}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:14px 26px;border-radius:10px}
+  .btn:focus-visible,.lang button:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+  [data-lang]{display:none}
+  body.da [data-lang="da"],body.en [data-lang="en"]{display:block}
+  body.da span[data-lang="da"],body.en span[data-lang="en"]{display:inline}
+</style>
+</head>
+<body class="da">
+
+<header>
+  <div class="bar">
+    <div class="org">
+      <span data-lang="da">Institut for Psykologi · Syddansk Universitet</span>
+      <span data-lang="en">Department of Psychology · University of Southern Denmark</span>
+    </div>
+    <div class="lang" role="group" aria-label="Sprog / Language">
+      <button type="button" id="btn-da" aria-pressed="true" onclick="setLang('da')">Dansk</button>
+      <button type="button" id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+    </div>
+  </div>
+</header>
+
+<!-- ======================= DANSK ======================= -->
+<main data-lang="da" lang="da">
+  <h1>Hvilken farvegengivelse ligger til grund for selektiv opmærksomhed?</h1>
+  <p class="sub">Deltageroplysninger til undersøgelse 1 · Ver 3.0, 11.12.2026</p>
+  <p class="jump">Læs venligst informationen nedenfor. Nederst på siden skal du besvare tre korte spørgsmål. Hvis du kan deltage, vises der herefter et link til at booke tid.</p>
+
+  <p>Du forespørges hermed til at deltage i et forskningsprojekt, der gennemføres af Institut for Psykologi ved Syddansk Universitet (SDU). Inden du træffer din beslutning, er det vigtigt, at du forstår, hvorfor undersøgelsen gennemføres, og hvad din deltagelse vil indebære. Læs venligst denne information grundigt igennem, og du er velkommen til at stille spørgsmål, hvis der er noget, du ikke forstår, eller hvis du ønsker yderligere oplysninger.</p>
+
+  <h2>Forsøgets metode og praktiske tilrettelæggelse</h2>
+  <p>Dette forsøg undersøger, hvordan forskelle mellem farver påvirker, hvor godt vi kan rette opmærksomheden mod noget bestemt på en skærm. I øjeblikket anvendes to farverum (måder at beskrive og måle farver på) oftest inden for psykologisk forskning: et perceptuelt farverum, som bygger på, hvordan vi oplever farver, og et fysiologisk farverum, som bygger på, hvordan øjet og hjernen opfanger farver. Ingen af disse tager dog højde for farvers indflydelse på opmærksomheden. Dette projekt har til formål at udvikle et nyt farverum, der tager højde for, at forskellige farver kan tiltrække opmærksomhed på forskellige måder.</p>
+  <p>Hvis du vil deltage, skal du løse en opgave på en computer. På skærmen ser du to grupper af farvede prikker i bevægelse. Din opgave er at lægge mærke til, når der sker en lille ændring.</p>
+  <p>Mens du løser opgaven, måler vi din hjernes elektriske aktivitet med en metode, der hedder EEG (elektroencefalografi). Hjernen sender hele tiden svage elektriske signaler, som kan opfanges udefra. Målingen er smertefri, og der sendes ikke strøm ind i din krop.</p>
+  <p>Til målingen skal du have en stofhue på hovedet. Huen har små huller, hvor elektroderne sidder. Vi fylder lidt gel i hullerne, så elektroderne får god kontakt med hovedbunden. Huen bør ikke føles ubehagelig.</p>
+  <p>For at målingen bliver så tydelig som mulig, er det vigtigt, at du:</p>
+  <ul>
+    <li>kun blinker i de korte pauser og ellers prøver at undgå det</li>
+    <li>kigger på midten af skærmen hele tiden</li>
+    <li>sidder så stille som muligt og slapper af i musklerne, især i ansigtet, fordi muskelspændinger kan forstyrre målingen</li>
+  </ul>
+  <p>Opgaven er delt op i runder på ca. fem minutter. Efter hver runde er der en kort pause, hvor du frit kan blinke og bevæge dig.</p>
+  <p>Når målingen er slut, kan du vaske gelen ud af håret. Vi har shampoo og hårtørrer.</p>
+  <p>Forsøget foregår i EEG-laboratoriet på Institut for Psykologi, SDU. Det varer ca. 2 timer (120 minutter), inklusive hårvask og en kort samtale til sidst.</p>
+
+  <h2>Risici ved deltagelse i undersøgelsen</h2>
+  <p>EEG-målingen gør ikke ondt og har ingen kendte bivirkninger, hverken på kort eller på lang sigt.</p>
+  <p>Prikkerne på skærmen blinker med en fast hastighed. Blinket er svagere end det, man ser på fjernsyn og almindelige computerskærme, og det udgør derfor ikke en reel risiko for at udløse anfald hos personer med lysfølsom epilepsi. For en sikkerheds skyld kan du alligevel ikke deltage, hvis du tidligere har haft epileptiske anfald.</p>
+  <p>Så vidt vi ved i dag, er der ingen andre risici, bivirkninger eller ulemper ved at deltage, ud over den tid det tager. Som i al forskning kan vi dog ikke helt udelukke, at der er risici eller belastninger, som vi endnu ikke kender til.</p>
+
+  <h2>Hvis forsøget må afbrydes</h2>
+  <p>Du kan til enhver tid trække dig fra forsøget, uden at angive en grund og uden at det får negative konsekvenser for dig.</p>
+  <p>Forskeren kan afslutte din deltagelse før tid, hvis det er sandsynligt, at målingerne ikke kan bruges bagefter. Det kan fx være, hvis der er mange forstyrrelser i EEG-målingen, eller hvis opgaven viser sig at være svær for dig at udføre.</p>
+  <p>Vi kan ikke forudse nogen risici, der ville få os til at afbryde hele undersøgelsen, og er ikke bekendt med undersøgelser, der har skullet afbrydes på grund af bivirkninger eller risici forbundet med EEG. EEG er en udbredt metode, der bruges over hele verden til mange forskellige formål og som har vist sig at være sikker.</p>
+
+  <h2>Behandling af personoplysninger</h2>
+  <p>Vi indsamler dine svar og reaktionstider i opgaven, EEG-målinger fra elektroder på hovedbunden og ved øjnene (de viser, hvordan dine øjne bevæger sig), samt dit køn, din alder og om du er højre- eller venstrehåndet. Vi indsamler ikke andre oplysninger om dig.</p>
+  <p>Oplysningerne er pseudonymiserede. Det betyder, at de ikke gemmes sammen med dit navn eller andre oplysninger, der direkte viser, hvem du er.</p>
+  <p>Under forsøget gemmes oplysningerne på de computere, der bruges til opgaven og til EEG-målingen. Bagefter flyttes de til en sikker server på SDU. Kun de forskere, der arbejder på projektet, har adgang til dem.</p>
+  <p>Projektet er registreret hos SDU’s juridiske team for databeskyttelse (GDPR-teamet), som har godkendt det. Oplysningerne behandles efter reglerne om databeskyttelse (databeskyttelsesloven § 10, stk. 1, og databeskyttelsesforordningens artikel 6, stk. 1, litra e).</p>
+  <p>SDU’s fulde information om behandling af personoplysninger kan du læse <a class="gdpr-link" href="#" target="_blank" rel="noopener">her (PDF, på engelsk)</a>.</p>
+
+  <h2>Fordelen ved forsøget</h2>
+  <p>Du får ikke selv direkte gavn af at deltage i forsøget. Din deltagelse bidrager til ny viden om, hvordan hjernen opfatter farver, når vi retter opmærksomheden mod noget bestemt. Den viden kan på sigt komme fremtidig forskning og samfundet til gode, for eksempel i design af software og hjemmesider.</p>
+
+  <h2>Aflønning og eventuelle øvrige goder</h2>
+  <p>Du modtager 120 kr. i timen for din deltagelse (240 kr. i alt for en session på 120 minutter). Beløbet er skattepligtigt.</p>
+  <p>Hvis du vælger at trække dig, før forsøget er slut, får du stadig 120 kr. i timen for den tid, du har deltaget.</p>
+
+  <h2>Økonomi</h2>
+  <p>Projektet er sat i gang af projektleder Søren Krogh Andersen. Det finansieres af Danmarks Frie Forskningsfond (DFF) med en bevilling kaldet “Forskningsprojekt 1” på i alt 3.155.040 kr. Beløbet er ét samlet beløb til hele projektet. Bevillingen dækker forskernes løn, udstyr og betaling til deltagerne (120 kr. i timen). Pengene administreres af Syddansk Universitet (SDU) via en konto, der kontrolleres af offentlige revisorer. Ingen af forskerne har økonomiske bånd til DFF eller andre, der har interesse i forsøget, ud over selve bevillingen.</p>
+
+  <h2>Kontaktperson</h2>
+  <p>Hvis du ønsker yderligere oplysninger om projektet, eller hvis du har spørgsmål før, under eller efter din deltagelse, er du velkommen til at kontakte:</p>
+  <div class="contacts">
+    <div class="card"><strong>Zuzanna Skora, ph.d.</strong>Postdoc<br>Institut for Psykologi, SDU<br>Campusvej 55, 5230 Odense M<br><a href="mailto:zkora@health.sdu.dk">zkora@health.sdu.dk</a><br><a href="tel:+4565503342">+45 65 50 33 42</a></div>
+    <div class="card"><strong>Prof. Søren Krogh Andersen</strong>Projektleder<br>Institut for Psykologi, SDU<br>Campusvej 55, 5230 Odense M<br><a href="mailto:skandersen@health.sdu.dk">skandersen@health.sdu.dk</a></div>
+  </div>
+
+  <h2>Dine generelle rettigheder som deltager</h2>
+  <p>Disse oplysninger suppleres af den vedlagte pjece <a class="rights-link" href="#" target="_blank" rel="noopener">“Forsøgspersonens rettigheder i sundhedsvidenskabelige forskningsprojekter”</a>. Vi opfordrer dig til at læse den, da den beskriver dine rettigheder som deltager.</p>
+
+  <div class="cta" id="book-da" data-l="da">
+    <h2 style="margin-top:0">Kan du deltage?</h2>
+    <p>Besvar venligst spørgsmålene, før du vælger en tid. Dit svar gemmes eller sendes ingen steder.</p>
+    <fieldset><legend>Har du tidligere haft epileptiske anfald?</legend>
+      <label><input type="radio" name="q1-da" value="yes"> Ja</label>
+      <label><input type="radio" name="q1-da" value="no"> Nej</label></fieldset>
+    <fieldset><legend>Har du en synsnedsættelse, som ikke er korrigeret med briller eller kontaktlinser?</legend>
+      <label><input type="radio" name="q2-da" value="yes"> Ja</label>
+      <label><input type="radio" name="q2-da" value="no"> Nej</label></fieldset>
+    <fieldset><legend>Har du en kendt farvesynsnedsættelse (fx farveblindhed)?</legend>
+      <label><input type="radio" name="q3-da" value="yes"> Ja</label>
+      <label><input type="radio" name="q3-da" value="no"> Nej</label></fieldset>
+    <div class="ok" hidden><p>Tak! Du kan deltage. Vælg en tid, der passer dig:</p><a class="btn booking-link" href="#">Book en tid</a></div>
+    <div class="no" hidden><p>Tak for din interesse. Desværre kan du ikke deltage i undersøgelsen ud fra dine svar. Du er velkommen til at kontakte os, hvis du har spørgsmål.</p></div>
+    <p class="small pdfp" style="margin:14px 0 0"><a class="pdf-link" href="#" download>Download deltageroplysningerne (PDF)</a></p>
+    <p class="small" style="margin:6px 0 0"><a class="gdpr-link" href="#" target="_blank" rel="noopener">Information om behandling af personoplysninger (PDF, på engelsk)</a></p>
+  </div>
+</main>
+
+<!-- ======================= ENGLISH ======================= -->
+<main data-lang="en" lang="en">
+  <h1>Which colour representation underlies selective attention?</h1>
+  <p class="sub">Participant information for study 1 · Ver 3.0, 11 Dec 2026</p>
+  <p class="jump">Please read the information below. At the bottom of the page you will find three short questions. If you are eligible to take part, a link for booking a time will then appear.</p>
+
+  <p>You are invited to take part in a research project conducted by the Department of Psychology at the University of Southern Denmark (SDU). Before you decide, it is important that you understand why the study is being carried out and what your participation will involve. Please read this information carefully. You are welcome to ask questions if anything is unclear or if you would like more information.</p>
+
+  <h2>Method and practical arrangements</h2>
+  <p>This experiment investigates how differences between colours affect how well we can direct attention to something specific on a screen. Two colour spaces (ways of describing and measuring colour) are currently the most widely used in psychological research: a perceptual colour space, based on how we experience colours, and a physiological colour space, based on how the eye and brain pick up colours. Neither of them, however, takes into account how colours influence attention. This project aims to develop a new colour space that accounts for the fact that different colours can attract attention in different ways.</p>
+  <p>If you take part, you will perform a task on a computer. On the screen you will see two groups of moving coloured dots. Your task is to notice when a small change occurs.</p>
+  <p>While you do the task, we measure the electrical activity of your brain using a method called EEG (electroencephalography). The brain continuously produces weak electrical signals that can be picked up from outside the head. The measurement is painless, and no electrical current is sent into your body.</p>
+  <p>For the measurement you will wear a fabric cap. The cap has small holes where the electrodes sit. We fill the holes with a little gel so the electrodes make good contact with your scalp. The cap should not feel uncomfortable.</p>
+  <p>To make the measurement as clear as possible, it is important that you:</p>
+  <ul>
+    <li>blink only during the short breaks and otherwise try to avoid it</li>
+    <li>look at the centre of the screen at all times</li>
+    <li>sit as still as possible and relax your muscles, especially in the face, because muscle tension can disturb the measurement</li>
+  </ul>
+  <p>The task is divided into rounds of about five minutes. After each round there is a short break in which you can blink and move freely.</p>
+  <p>When the measurement is finished, you can wash the gel out of your hair. We provide shampoo and a hair dryer.</p>
+  <p>The experiment takes place in the EEG laboratory at the Department of Psychology, SDU. It lasts about 2 hours (120 minutes), including hair washing and a short conversation at the end.</p>
+
+  <h2>Risks of taking part</h2>
+  <p>The EEG measurement is not painful and has no known side effects, either short-term or long-term.</p>
+  <p>The dots on the screen flicker at a fixed rate. The flicker is weaker than what you see on television and ordinary computer screens, and it therefore poses no real risk of triggering seizures in people with photosensitive epilepsy. As a precaution, however, you cannot take part if you have previously had epileptic seizures.</p>
+  <p>As far as we know today, there are no other risks, side effects or disadvantages to taking part, apart from the time it takes. As in all research, however, we cannot completely rule out risks or burdens that we do not yet know about.</p>
+
+  <h2>If the experiment must be stopped</h2>
+  <p>You can withdraw from the experiment at any time, without giving a reason and without any negative consequences for you.</p>
+  <p>The researcher may end your participation early if it is likely that the measurements cannot be used afterwards, for example if there is a lot of interference in the EEG recording or if the task turns out to be difficult for you to perform.</p>
+  <p>We cannot foresee any risks that would lead us to stop the whole study, and we are not aware of studies that have had to be stopped because of side effects or risks associated with EEG. EEG is a widely used method, applied all over the world for many different purposes, and it has proven to be safe.</p>
+
+  <h2>Processing of personal data</h2>
+  <p>We collect your responses and reaction times in the task, EEG recordings from electrodes on the scalp and near the eyes (which show how your eyes move), as well as your gender, age and whether you are right- or left-handed. We collect no other information about you.</p>
+  <p>The data are pseudonymised. This means they are not stored together with your name or other information that directly shows who you are.</p>
+  <p>During the experiment the data are stored on the computers used for the task and for the EEG recording. Afterwards they are moved to a secure server at SDU. Only the researchers working on the project have access to them.</p>
+  <p>The project is registered with SDU’s legal data protection team (the GDPR team), which has approved it. The data are processed in accordance with data protection rules (the Danish Data Protection Act, section 10(1), and the General Data Protection Regulation, Article 6(1)(e)).</p>
+  <p>You can read SDU’s full information on the processing of personal data <a class="gdpr-link" href="#" target="_blank" rel="noopener">here (PDF)</a>.</p>
+
+  <h2>Benefit of the experiment</h2>
+  <p>You will not benefit directly from taking part. Your participation contributes to new knowledge about how the brain perceives colours when we direct attention to something specific. In time, this knowledge may benefit future research and society, for example in the design of software and websites.</p>
+
+  <h2>Remuneration and other benefits</h2>
+  <p>You will receive DKK 120 per hour for your participation (DKK 240 in total for a 120-minute session). The payment is taxable.</p>
+  <p>If you choose to withdraw before the experiment is over, you will still receive DKK 120 per hour for the time you took part.</p>
+
+  <h2>Economy</h2>
+  <p>The project was initiated by the project leader, Søren Krogh Andersen. It is funded by the Independent Research Fund Denmark (DFF) through a grant called “Forskningsprojekt 1” totalling DKK 3,155,040. This is a single sum for the whole project. The grant covers researcher salaries, equipment and payment to participants (DKK 120 per hour). The funds are administered by the University of Southern Denmark (SDU) through an account audited by public auditors. None of the researchers has financial ties to DFF or to anyone else with an interest in the experiment, beyond the grant itself.</p>
+
+  <h2>Contact</h2>
+  <p>If you would like more information about the project, or have questions before, during or after your participation, you are welcome to contact:</p>
+  <div class="contacts">
+    <div class="card"><strong>Zuzanna Skora, PhD</strong>Postdoc<br>Department of Psychology, SDU<br>Campusvej 55, 5230 Odense M<br><a href="mailto:zkora@health.sdu.dk">zkora@health.sdu.dk</a><br><a href="tel:+4565503342">+45 65 50 33 42</a></div>
+    <div class="card"><strong>Prof. Søren Krogh Andersen</strong>Project leader<br>Department of Psychology, SDU<br>Campusvej 55, 5230 Odense M<br><a href="mailto:skandersen@health.sdu.dk">skandersen@health.sdu.dk</a></div>
+  </div>
+
+  <h2>Your general rights as a participant</h2>
+  <p>This information is supplemented by the enclosed leaflet <a class="rights-link" href="#" target="_blank" rel="noopener">“The rights of the subject in a health research project”</a>. We encourage you to read it, as it describes your rights as a participant.</p>
+
+  <div class="cta" id="book-en" data-l="en">
+    <h2 style="margin-top:0">Can you take part?</h2>
+    <p>Please answer the questions below before choosing a time. Your answer is not stored or sent anywhere.</p>
+    <fieldset><legend>Have you ever had epileptic seizures?</legend>
+      <label><input type="radio" name="q1-en" value="yes"> Yes</label>
+      <label><input type="radio" name="q1-en" value="no"> No</label></fieldset>
+    <fieldset><legend>Do you have a visual impairment that is not corrected with glasses or contact lenses?</legend>
+      <label><input type="radio" name="q2-en" value="yes"> Yes</label>
+      <label><input type="radio" name="q2-en" value="no"> No</label></fieldset>
+    <fieldset><legend>Do you have a known colour vision deficiency (e.g. colour blindness)?</legend>
+      <label><input type="radio" name="q3-en" value="yes"> Yes</label>
+      <label><input type="radio" name="q3-en" value="no"> No</label></fieldset>
+    <div class="ok" hidden><p>Thank you! You can take part. Please choose a time that suits you:</p><a class="btn booking-link" href="#">Book a session</a></div>
+    <div class="no" hidden><p>Thank you for your interest. Unfortunately, based on your answers you cannot take part in this study. You are welcome to contact us if you have any questions.</p></div>
+    <p class="small pdfp" style="margin:14px 0 0"><a class="pdf-link" href="#" download>Download the participant information (PDF, Danish)</a></p>
+    <p class="small" style="margin:6px 0 0"><a class="gdpr-link" href="#" target="_blank" rel="noopener">Information on the processing of personal data (PDF)</a></p>
+  </div>
+</main>
+
+<script>
+  /* ===================== CONFIG – edit these ===================== */
+  var BOOKING_URL = "https://bookings.cloud.microsoft/book/ColourExperimentsSDU@sdu.dk/?ismsaljsauthenabled";
+  var RIGHTS_URL_DA = "https://www.videnskabsetik.dk/deltagelse-i-kliniske-forsoeg/dine-rettigheder-som-forsoegsperson/forsoegspersoners-rettigheder-i-et-sundhedsvidenskabeligt-forskningsprojekt";
+  var RIGHTS_URL_EN = RIGHTS_URL_DA; /* replace if an English version exists */
+  var PDF_URL = "3a_Deltageroplysningerne_v3.pdf"; /* upload next to index.html; "" hides the link */
+  var GDPR_URL = "Oplysningspligt_ENG_Zuzanna.pdf"; /* upload next to index.html */
+  /* =============================================================== */
+
+  document.querySelectorAll('.booking-link').forEach(function(a){ a.href = BOOKING_URL; });
+  document.querySelectorAll('main[data-lang="da"] .rights-link').forEach(function(a){ a.href = RIGHTS_URL_DA; });
+  document.querySelectorAll('main[data-lang="en"] .rights-link').forEach(function(a){ a.href = RIGHTS_URL_EN; });
+  document.querySelectorAll('.pdf-link').forEach(function(a){
+    if (PDF_URL) { a.href = PDF_URL; } else { a.parentNode.style.display = 'none'; }
+  });
+
+  document.querySelectorAll('.gdpr-link').forEach(function(a){ a.href = GDPR_URL; });
+
+  document.querySelectorAll('.cta').forEach(function(box){
+    box.addEventListener('change', function(){
+      var ok = box.querySelector('.ok'), no = box.querySelector('.no');
+      var total = box.querySelectorAll('fieldset').length;
+      var checked = box.querySelectorAll('input[type="radio"]:checked');
+      var anyYes = box.querySelector('input[value="yes"]:checked');
+      ok.hidden = no.hidden = true;
+      if (anyYes) no.hidden = false;
+      else if (checked.length === total) ok.hidden = false;
+    });
+  });
+
+  function setLang(l){
+    document.body.className = l;
+    document.documentElement.lang = l;
+    document.getElementById('btn-da').setAttribute('aria-pressed', l === 'da');
+    document.getElementById('btn-en').setAttribute('aria-pressed', l === 'en');
+    document.title = l === 'da' ? 'Deltagerinformation – Farvestudie 1, SDU' : 'Participant information – Colour Study 1, SDU';
+    try { history.replaceState(null, '', l === 'en' ? '#en' : '#da'); } catch (e) {}
+  }
+  if (location.hash === '#en' || location.hash === '#book-en' || /[?&]lang=en/.test(location.search)) setLang('en'); else setLang('da');
+</script>
+</body>
+</html>
