@@ -62,7 +62,7 @@
 <main data-lang="da" lang="da">
   <h1>Hvilken farvegengivelse ligger til grund for selektiv opmærksomhed?</h1>
   <p class="sub">Deltageroplysninger til undersøgelse 1 · Ver 3.0, 11.12.2026</p>
-  <p class="jump">Læs venligst informationen nedenfor. Nederst på siden skal du besvare tre korte spørgsmål. Hvis du kan deltage, vises der herefter et link til at booke tid.</p>
+  <p class="jump">Læs venligst informationen nedenfor. Nederst på siden skal du besvare fire korte spørgsmål. Hvis du kan deltage, vises der herefter et link til at booke tid.</p>
 
   <p>Du forespørges hermed til at deltage i et forskningsprojekt, der gennemføres af Institut for Psykologi ved Syddansk Universitet (SDU). Inden du træffer din beslutning, er det vigtigt, at du forstår, hvorfor undersøgelsen gennemføres, og hvad din deltagelse vil indebære. Læs venligst denne information grundigt igennem, og du er velkommen til at stille spørgsmål, hvis der er noget, du ikke forstår, eller hvis du ønsker yderligere oplysninger.</p>
 
@@ -121,6 +121,9 @@
   <div class="cta" id="book-da" data-l="da">
     <h2 style="margin-top:0">Kan du deltage?</h2>
     <p>Besvar venligst spørgsmålene, før du vælger en tid. Dit svar gemmes eller sendes ingen steder.</p>
+    <fieldset data-ok="yes"><legend>Er du mellem 18 og 50 år?</legend>
+      <label><input type="radio" name="qage-da" value="yes"> Ja</label>
+      <label><input type="radio" name="qage-da" value="no"> Nej</label></fieldset>
     <fieldset><legend>Har du tidligere haft epileptiske anfald?</legend>
       <label><input type="radio" name="q1-da" value="yes"> Ja</label>
       <label><input type="radio" name="q1-da" value="no"> Nej</label></fieldset>
@@ -141,7 +144,7 @@
 <main data-lang="en" lang="en">
   <h1>Which colour representation underlies selective attention?</h1>
   <p class="sub">Participant information for study 1 · Ver 3.0, 11 Dec 2026</p>
-  <p class="jump">Please read the information below. At the bottom of the page you will find three short questions. If you are eligible to take part, a link for booking a time will then appear.</p>
+  <p class="jump">Please read the information below. At the bottom of the page you will find four short questions. If you are eligible to take part, a link for booking a time will then appear.</p>
 
   <p>You are invited to take part in a research project conducted by the Department of Psychology at the University of Southern Denmark (SDU). Before you decide, it is important that you understand why the study is being carried out and what your participation will involve. Please read this information carefully. You are welcome to ask questions if anything is unclear or if you would like more information.</p>
 
@@ -200,6 +203,9 @@
   <div class="cta" id="book-en" data-l="en">
     <h2 style="margin-top:0">Can you take part?</h2>
     <p>Please answer the questions below before choosing a time. Your answer is not stored or sent anywhere.</p>
+    <fieldset data-ok="yes"><legend>Are you between 18 and 50 years of age?</legend>
+      <label><input type="radio" name="qage-en" value="yes"> Yes</label>
+      <label><input type="radio" name="qage-en" value="no"> No</label></fieldset>
     <fieldset><legend>Have you ever had epileptic seizures?</legend>
       <label><input type="radio" name="q1-en" value="yes"> Yes</label>
       <label><input type="radio" name="q1-en" value="no"> No</label></fieldset>
@@ -237,12 +243,16 @@
   document.querySelectorAll('.cta').forEach(function(box){
     box.addEventListener('change', function(){
       var ok = box.querySelector('.ok'), no = box.querySelector('.no');
-      var total = box.querySelectorAll('fieldset').length;
-      var checked = box.querySelectorAll('input[type="radio"]:checked');
-      var anyYes = box.querySelector('input[value="yes"]:checked');
+      var sets = box.querySelectorAll('fieldset'), answered = 0, excluded = false;
+      sets.forEach(function(f){
+        var c = f.querySelector('input:checked');
+        if (!c) return;
+        answered++;
+        if (c.value !== (f.getAttribute('data-ok') || 'no')) excluded = true;
+      });
       ok.hidden = no.hidden = true;
-      if (anyYes) no.hidden = false;
-      else if (checked.length === total) ok.hidden = false;
+      if (excluded) no.hidden = false;
+      else if (answered === sets.length) ok.hidden = false;
     });
   });
 
